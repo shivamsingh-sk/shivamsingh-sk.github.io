@@ -22,7 +22,7 @@ export async function getStaticPaths() {
       getCollection('publications'),
       getCollection('talks'),
       getCollection('teaching'),
-      getCollection('portfolio'),
+      getCollection('research'),
       getCollection('pages'),
     ]);
 
@@ -30,11 +30,6 @@ export async function getStaticPaths() {
 
   const staticRoutes: { slug: string; title: string; category: string }[] = [
     { slug: 'default', title: siteConfig.title, category: 'Portfolio' },
-    ...pages.map((p) => ({
-      slug: p.id,
-      title: p.data.title,
-      category: 'Portfolio',
-    })),
     { slug: '404', title: 'Page Not Found', category: 'Page' },
   ];
 
@@ -112,11 +107,11 @@ export async function getStaticPaths() {
   }
 
   for (const { slug, item: project } of buildCollectionPaths(
-    'portfolio',
+    'research',
     portfolio
   )) {
     items.push({
-      params: { slug: `portfolio/${slug}` },
+      params: { slug: `research/${slug}` },
       props: {
         item: {
           title: project.data.title,

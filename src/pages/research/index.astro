@@ -1,0 +1,28 @@
+---
+import { getCollection } from 'astro:content';
+
+import ListLayout from '@layouts/ListLayout.astro';
+
+import { getPortfolioUrl } from '@utils/url';
+
+const items = (await getCollection('research')).sort(
+  (a, b) => a.data.order - b.data.order
+);
+---
+
+<ListLayout title="Research">
+  {
+    items.map((item) => (
+      <article class="archive__item research-item">
+        <img src={item.data.image} alt={item.data.title} loading="lazy" />
+        <h2>
+          <a href={getPortfolioUrl(item)}>{item.data.title}</a>
+        </h2>
+        <p class="meta">
+          {item.data.timeline} · {item.data.venue}
+        </p>
+        <p>{item.data.description}</p>
+      </article>
+    ))
+  }
+</ListLayout>

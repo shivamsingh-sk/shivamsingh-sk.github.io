@@ -125,6 +125,11 @@ const portfolio = defineCollection({
   schema: portfolioSchema,
 });
 
+const research = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/research' }),
+  schema: portfolioSchema.extend({ order: z.number() }),
+});
+
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/pages' }),
   schema: pageSchema,
@@ -136,5 +141,6 @@ export const collections = {
   talks,
   teaching,
   portfolio,
+  research,
   pages,
 };

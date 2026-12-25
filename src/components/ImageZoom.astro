@@ -1,0 +1,25 @@
+---
+// Click any content image to enlarge it
+---
+
+<script>
+  function openZoom(image: HTMLImageElement) {
+    const box = document.createElement('dialog');
+    box.className = 'zoom-box';
+    const big = document.createElement('img');
+    big.src = image.currentSrc || image.src;
+    big.alt = image.alt;
+    box.appendChild(big);
+    box.addEventListener('click', () => box.close());
+    box.addEventListener('close', () => box.remove());
+    document.body.appendChild(box);
+    box.showModal();
+  }
+
+  const selector = '.prose img, .research-item img';
+
+  document.addEventListener('click', (event) => {
+    const target = event.target as HTMLElement;
+    if (target.matches(selector)) openZoom(target as HTMLImageElement);
+  });
+</script>

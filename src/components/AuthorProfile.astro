@@ -422,6 +422,17 @@ const AUTHOR_SERVICES: AuthorServiceDef[] = [
         )
       }
       {
+        author.affiliation && (
+          <li class="flex items-center gap-2.5">
+            <Icon
+              name="fa6-solid:flask"
+              class="h-4 w-4 shrink-0 text-(--global-text-color-light)"
+            />
+            <span>{author.affiliation}</span>
+          </li>
+        )
+      }
+      {
         author.website && (
           <li class="flex items-center gap-2.5">
             <Icon

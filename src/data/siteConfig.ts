@@ -20,6 +20,8 @@ export interface AuthorConfig {
   location?: string;
   /** Primary university, institute, or employer */
   employer?: string;
+  /** Second affiliation */
+  affiliation?: string;
   /** Personal, lab, or institution website URL */
   website?: string;
   /** Contact email address */
@@ -179,8 +181,9 @@ export const siteConfig: SiteConfig = {
     avatar: '/images/profile.png',
     name: 'Shivam Kumar Singh',
     bio: 'Civil Engineer · Hydrology & Disaster Risk Management',
-    location: 'Nepal',
-    employer: 'Picasso Consultant Pvt. Ltd.',
+    location: 'Kathmandu, Nepal',
+    employer: 'Picasso Consultant Pvt. Ltd., Kathmandu',
+    affiliation: 'IIHR, Kathmandu',
     email: 'singhshivamkr9@gmail.com',
     github: 'shivamsingh-sk',
     linkedin: 'https://www.linkedin.com/in/shivam-singh-885713233/',

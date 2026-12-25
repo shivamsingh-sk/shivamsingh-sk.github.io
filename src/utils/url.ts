@@ -200,4 +200,4 @@ export const getTeachingUrl = (item: {
 export const getPortfolioUrl = (item: {
   id: string;
   data: { permalink?: string };
-}): string => getCollectionItemUrl('portfolio', item);
+}): string => getCollectionItemUrl('research', item);

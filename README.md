@@ -17,3 +17,10 @@ Upload it to `public/images/work/` (or `research/`, `conferences/`, `certificate
     ![Short caption](../images/work/photo-name.jpg)
 
 Each saved change on the `main` branch updates the website automatically.
+
+## Research and conference pages
+
+- One file per project: `src/content/research/` (`order` sets the position in the list)
+- Conference detail pages: `src/content/pages/conferences/`
+- Research figures: `public/images/research/`
+- CV page shows images of the PDF (`public/images/cv-*.jpg`), so replace those too when the CV changes.

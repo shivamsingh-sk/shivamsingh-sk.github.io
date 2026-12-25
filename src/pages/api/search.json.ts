@@ -18,7 +18,7 @@ export const GET: APIRoute = async () => {
       getCollection('publications'),
       getCollection('talks'),
       getCollection('teaching'),
-      getCollection('portfolio'),
+      getCollection('research'),
       getCollection('pages'),
     ]);
 
@@ -53,7 +53,7 @@ export const GET: APIRoute = async () => {
     ...portfolio.map((p) => ({
       title: parseInline(p.data.title),
       url: getPortfolioUrl(p),
-      type: 'Portfolio',
+      type: 'Research',
       description: parseInline(p.data.description),
     })),
     ...pages.map((p) => ({

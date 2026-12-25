@@ -1,16 +1,16 @@
 ---
 title: Publications
-description: Manuscripts under review and in preparation
+description: Manuscripts under review and under preparation
 ---
 
 ## Under review
 
-1. **Singh, S.K.**, Yadav, S.K., Khadka, N., Gouli, M.R., Bhattarai, P.K., Poudel, U. *A Comprehensive Analysis of Flood Susceptibility Modelling by Synergistic Approach of Machine Learning, GIS and Remote Sensing.* Under review, **Hydrology Research**.
+1. **Shivam Kumar Singh**, Atul Man Joshi, Pawan Kumar Bhattarai, Saroj Karki, Sanjay Kumar Yadav, Utsav Poudel, Nitesh Sharma, Manish Raj Gouli, Nitesh Khadka. [*Integrating Physical Modelling and Machine Learning for Flood Susceptibility Mapping in Kathmandu Valley.*](/research/flood-susceptibility/) Under review, **Hydrology Research** (IWA Publishing).
 
-2. **Singh, S.K.**, Joshi, A.M., Tamang, B.B., Khadka, N., Gurung, B. *Assessing Landslide Susceptibility Using Machine Learning Model in West Rukum, Nepal.* Under review, **Discover Geoscience**.
+2. **Shivam Kumar Singh**, Atul Man Joshi, Bal Bahadur Tamang, Bishal Gurung, Nitesh Khadka. [*Spatial Modelling of Landslides by Integrating Geospatial Intelligence and Machine Learning Classifiers in West Rukum District, Nepal.*](/research/landslide-west-rukum/) Under review, **Discover Hazards**.
 
-## In preparation
+## Under preparation
 
-1. **Singh, S.K.**, Poudel, U., Gouli, M.R., Yadav, S.K., Sharma, N., Bhattarai, P.K., Regmi, R.K., Karki, S. *Reconstruction of 2024 September Flood Kathmandu Valley: A Coupled Hydrological and Hydrodynamic Modelling Approach.*
+1. **Shivam Kumar Singh**, Atul Man Joshi, Jyoti Moktan, Nitesh Khadka. [*Unveiling the Dynamics of Flood Hazard under Changing Climate and Land Use: A Hybrid Approach in Tila River Basin, Nepal.*](/research/tila-river-basin/)
 
-2. **Singh, S.K.** et al. *Watershed Prioritization and Identification of Vulnerable Zones in Bagmati River Basin Using Morphometric Analysis and GIS-based Approach.*
+2. **Shivam Kumar Singh** et al. *Watershed Prioritization and Identification of Vulnerable Zones in Bagmati River Basin Using Morphometric Analysis and GIS-based Approach.*

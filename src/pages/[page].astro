@@ -7,7 +7,7 @@ export async function getStaticPaths() {
   const pages = await getCollection('pages');
 
   return pages
-    .filter((page) => page.id !== 'about' && page.id !== 'terms')
+    .filter((page) => !['about', 'terms', 'research'].includes(page.id) && !page.id.includes('/'))
     .map((page) => ({ params: { page: page.id }, props: { page } }));
 }
 

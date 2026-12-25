@@ -57,4 +57,14 @@ description: Work experience in hydrology and disaster risk reduction
 
 **Institute for Integrated Hydro Environment and Research (IIHR)** · October 2025 – present
 
-Watershed management assessment in the Bagmati Basin. Details are on the Research page.
+### Watershed management assessment, Bagmati Basin
+
+- Watershed prioritisation of the Bagmati River Basin by erosion potential and hydrological response, using MCDM-AHP with hydrological, topographical, geological, environmental, socio-economic and risk parameters.
+- Principal Component Analysis (PCA) to reduce redundancy among indicators and select relevant factors.
+- Spatial zonation to support watershed management, disaster risk reduction and climate resilience.
+- GIS maps, technical report and recommendations for soil erosion control and land-use planning.
+- Field surveys and stakeholder meetings.
+
+### About IIHR
+
+[IIHR](https://iihr.org.np/about-us/) is a non-profit research-for-development organisation in Nepal working on water resources and environment, including water-induced disasters and climate change. It also runs [webinars and training programmes](https://iihr.org.np/news-and-events-2/). My area of interest there is hydrology and hydro-climatology ([IIHR team](https://iihr.org.np/our-team/)).
